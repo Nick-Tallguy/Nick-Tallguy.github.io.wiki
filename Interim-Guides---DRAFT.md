@@ -1,5 +1,5 @@
-Interim Guides - why we need them
-==================================
+Why we need them
+----------------
 
 There are something in the region of 100 guides in [Learnosm](http://learnosm.org/en/) many of which appear in several languages. However most guides lack at least one language, and which leads to '404' or 'broken link' messages.  
 
