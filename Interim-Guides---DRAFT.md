@@ -12,3 +12,9 @@ The Aim
 is to produce a guide for each missing language guide. You can view the [current position in relation to guides within LearnOSM in this 'read only' document](https://docs.google.com/spreadsheets/d/1NlJHTYAYpyyF5o9D8UMAsSzFG7lHY2cIi2mzncx530w/edit?usp=sharing). Click on the tab relating to a [staging site](http://nick-tallguy.github.io/en/), which is where we test things before passing them on to LearnOSM. The third column onwards on this spreadsheet relates to a language identified by its two letter ISO code (there are variations - the site cannot cope with 'no' so 'nb' has been used). Make sure you scroll down - there are currently 111 rows in use on this spreadsheet.  
 
 As you scroll down, you will start to see the word 'missing' appearing in cells, which indicates that there is no guide available in that language, and no interim guide has been created either. You should also see at least a few cells that have been coloured khaki, and have the word **Interim** in the cell.
+
+Producing an Interim Guide using the GitHub website tools
+---------------------------------------------------------
+1.  Look at the [site audit spreadsheet](https://docs.google.com/spreadsheets/d/1NlJHTYAYpyyF5o9D8UMAsSzFG7lHY2cIi2mzncx530w/edit?usp=sharing) and establish which guide you would like to produce an interim guide for. 
+2.  See which languages that guide is actually available in, and navigate within [the staging site on Github](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io)  
+3.  Using your mouse click on **_posts** then the two letter code for the language where a guide already exists, for instance **en** - I'm going to chose **/coordination/** and the file **0500-10-25-tasking-manager.md**
