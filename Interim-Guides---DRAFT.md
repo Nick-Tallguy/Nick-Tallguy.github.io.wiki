@@ -1,7 +1,7 @@
 Why we need them
 ----------------
 
-There are something in the region of 100 guides in [Learnosm](http://learnosm.org/en/) many of which appear in several languages. However most guides lack at least one language, and which leads to '404' or 'broken link' messages.  
+There are something in the region of 100 guides in [Learnosm](http://learnosm.org/en/) many of which appear in several languages. However most guides lack at least one language, which leads to '404' or 'broken link' messages.  
 
 For instance, go to [Putting Maps on a Website with Mapbox](http://learnosm.org/en/map-design/mapbox/), then click on the link for [French](http://learnosm.org/fr/map-design/mapbox/) and you will see a web page indicating **404:Page Not Found**, which is not particularly helpful as you now do not know which languages that particular guide may be available in. Furthermore, if you start in French on the site, and search for **Putting Maps on a Website with Mapbox** you will receive no hits. 
 
