@@ -19,7 +19,7 @@ Initially navigate to [one of the existing interim guides, such as this one for 
 
 Look at the [site audit spreadsheet](https://docs.google.com/spreadsheets/d/1NlJHTYAYpyyF5o9D8UMAsSzFG7lHY2cIi2mzncx530w/edit?usp=sharing) and establish which guide you would like to produce an interim guide for.  
 
-Establish which languages that guide is actually available in, and navigate to one of the existing guides on [the staging site on Github](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io). Navigate to the file (_posts/en/coordination/0500-10-25-tasking-manager.md) by clicking on _posts then the two letter code for the language where a guide already exists, for instance en - I'm going to choose /coordination/ and the file 0500-10-25-tasking-manager.md. When the guide displays it's header will look something like this  
+Establish which languages that guide is actually available in, and navigate to one of the existing guides on [the staging site on Github](https://github.com/Nick-Tallguy/Nick-Tallguy.github.io). Navigate to the file for an existing guide - I'm showing the Tasking Manager in this example (_posts/en/coordination/0500-10-25-tasking-manager.md) by clicking on _posts then the two letter code for the language where a guide already exists, for instance en - I'm going to choose /coordination/ and the file 0500-10-25-tasking-manager.md. When the guide displays it's header will look something like this (after you've clicked on the pencil symbol)  
 
     ---  
     layout: doc  
