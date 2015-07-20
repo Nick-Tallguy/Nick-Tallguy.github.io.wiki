@@ -4,6 +4,27 @@ You are viewing these instructions on a 'staging site', but the information is t
 
 LearnOSM has not used Transifex before, and we're also learning! Feedback is appreciated. At present we're not sure how many formatting marks will actually appear in the file that you view, or in the file which we download at the end of the process, so this guide is written on a very provisional basis.
 
+##Priorities  
+
+We are carrying out a review of any guide before uploading it to Transifex, and you will see the date of that review at the head of the file. Some of these guides may already have been translated, but we can only offer the guide for translation from the latest version, which will be the one with the review date. It may be that only the context has altered where some guides have moved to different sections of LearnOSM.    
+
+###essential-setup.txt
+This is the file that contains all of the strings we need to use to make a language appear on the site, and to label all of the buttons. It's the first file we will need translating. Many of the strings appear on the Home page of the language you are translating, other strings will be used by the maintenance volunteers when they are adding downloadable versions of the guides, and also to add links to available sections.  
+
+###The priorities column  
+When you view the list of 'resources' for translation you should see a timer icon at the far right of the list. We can alter the priority of a guide using this timer. At present the only 'resource' which has a priority set is the **essential-setup.txt** resource which we need for ongoing maintenance. If / when there is an ongoing **Activation** because of a disaster, other guides may be labelled as more urgent.  
+
+###beginners section  
+For anyone new to Hot, the beginners section will give them some understanding of the system, and how to carryout basic editing.
+
+###JOSM
+Considered by many to be the editor needed if a 'mapper' is to progress beyond the beginner stage.  
+
+###Coordination  
+This section is being completely reviewed during 2015, & sections will only appear for translation when we are satisfied they are anticipated to be 'stable'. 
+
+###Other Chapters
+If you have an interest in a particular subject, or role within an organisation, you may wish to translate something from elsewhere on the site. If we've reviewed it, and the images associated with the site, it will be available for translation. If there is something you wish to see translated, but it is not available at present, please let us know and we will prioritize it.  email to learnosm@hotosm.org is the easiest route.
 ##What to translate
 ###From this header,  
 `---`  
@@ -33,4 +54,3 @@ as should the file link which relates to it, which will probably be at the foot 
 `[image1]: /images/beginner/id-editor_image1.png`    
 
 The spaces at the beginning of lines of text are formatting instructions that the text and images should be indented. There are often two spaces at the end of a line of text, which is also a formatting instruction, as is  `>`  if it is at the beginning of a line. 
-
