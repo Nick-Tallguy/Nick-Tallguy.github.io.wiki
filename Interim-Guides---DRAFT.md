@@ -47,7 +47,8 @@ Save your document again, which should look like this;
     # Tasking Manager   
     ================= 
     
-    This guide is currently unavailable. It is being translated. Please refer to it in: 
+    This guide is currently unavailable. It is being translated. Please refer  
+    to it in: 
     [English as a Google document](https://docs.google.com/document/d/1G2LrM0ASKh7X175Hi16srnOBtofmsZwlj5x7EJTvi1g/edit)  
     or  
     Please refer to it in [French](/fr/intermediate/editing-the-wiki/)
@@ -96,7 +97,8 @@ If the guide is available in other languages as well, I add this information to 
     # Tasking Manager   
     =================  
     
-    This guide is currently unavailable. It is being translated. Please refer to it in:  
+    This guide is currently unavailable. It is being translated. 
+    Please refer to it in:  
     [English](/en/coordination/tasking-manager/)  
     [Deutsch](/de/coordination/tasking-manager/)  
     [Bahasa Indonesia](/bi/coordination/tasking-manager/)  
