@@ -29,7 +29,7 @@ Establish which languages that guide is actually available in, and navigate to o
     category: coordination  
     ---  
     
-    # Tasking Manager   
+    Tasking Manager   
     ================= 
 
 Copy this header information, and paste it into your text editor, replacing the header information that you did have. 
@@ -44,7 +44,7 @@ Save your document again, which should look like this;
     category: coordination  
     ---  
     
-    # Tasking Manager   
+    Tasking Manager   
     ================= 
     
     This guide is currently unavailable. It is being translated. Please refer  
@@ -53,7 +53,7 @@ Save your document again, which should look like this;
     or  
     Please refer to it in [French](/fr/intermediate/editing-the-wiki/)
     
-    To help produce translations for this site, go to [https://www.transifex.com](https://www.transifex.com) and search for **HOT-OSM**.  
+    To help produce translations for this site, go to <https://www.transifex.com> and search for **HOT-OSM**.  
 
 I wish to produce an interim guide for placing in the French section of LearnOSM, so I change the 'en' letters to 'fr' in my text editor file;  
 
@@ -94,7 +94,7 @@ If the guide is available in other languages as well, I add this information to 
     category: coordination  
     ---  
     
-    # Tasking Manager   
+    Tasking Manager   
     =================  
     
     This guide is currently unavailable. It is being translated. 
