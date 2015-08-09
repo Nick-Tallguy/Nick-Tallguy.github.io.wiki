@@ -105,7 +105,7 @@ If the guide is available in other languages as well, I add this information to 
     [Español](/es/coordination/tasking-manager/)  
     [日本語](/ja/coordination/tasking-manager/)  
     
-    To help produce translations for this site, go to [https://www.transifex.com](https://www.transifex.com) and search for **HOT-OSM**.  
+    To help produce translations for this site, go to <https://www.transifex.com> and search for **HOT-OSM**.  
 
 ###Creating the new interim guide in Github.
 
