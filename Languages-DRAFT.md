@@ -7,7 +7,6 @@ This involves editing 3 files;
 /_config.yml  
 /_layouts/default.html  
 
----
 ###all-translation.json
 Controls the language fields at the top of each web page. Adding a new language involves adding a section with this format (just copy & paste an existing section and then alter the two letter iso code explained below).    
 
