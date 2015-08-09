@@ -116,5 +116,3 @@ Navigate to where you wish to insert the guide
 You will need to name your new file - the same as the original in the English section = **0500-10-25-tasking-manager.md**  
 
 The text in the file is a complete copy and paste of the contents of the text file you created. You can click on preview to make sure that the formatting appears okay, before you save your changes, submitting a 'pull request' which will place your changes into the queue for one of the site admins to deal with. 
-
-> Note - using this method I was able to produce 12 interim guides in less than an hour - one each for the [mobile-mapping header](http://nick-tallguy.github.io/uk/mobile-mapping/). Once the initial .txt file is created it is quite quick to produce the other interim guides for the same section or row, one for each language.
