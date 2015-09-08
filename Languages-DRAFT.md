@@ -1,4 +1,12 @@
-#Languages - DRAFT  
+#Languages & Translations - DRAFT  
+
+##Transifex - managing the translation process
+
+The files within LearnOSM have a suffix of .md  and are in the **markdown** format. The Transifex site does not entirely understand this format, but it will accept the files with their original filename, if they are described as a .txt file when uploading them. 
+
+To submit a file/module for translaton, navigate to <https://www.transifex.com/hotosm/learnosm-1/content/> and click on the green button **+ Add New Resource** which will launch a window 
+
+
 
 ##Adding New Languages
 This involves editing 3 files;
