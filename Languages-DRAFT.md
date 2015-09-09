@@ -28,7 +28,7 @@ Within the language concerned, click on the filename for a file which is complet
 **for_use_learnosm-1_0600-12-13-osm-in-qgismd_de.txt**  
 
 rename the file: **0600-12-13-osm-in-qgis.md** and place it in the appropriate folder, in this case
-    /home/nick/HOT/Test_Learnosm/Nick-Tallguy.github.io/_posts/de/coordination  
+    /home/nick/HOT/Test_Learnosm/Nick-Tallguy.github.io/_posts/de/osm-data  
 
 Before uploading, make sure the header information does not need amending. In this instance the translator has already carried out the necessary changes, and the header information is;
 
