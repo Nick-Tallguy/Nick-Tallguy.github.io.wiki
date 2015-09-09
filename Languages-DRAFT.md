@@ -46,7 +46,20 @@ Before uploading, make sure the header information does not need amending. In th
 Now add this to LearnOSM, probably via this staging site, in your usual way. 
 
 >**Note**  
->If in any doubt, run a few 'dip tests' on the text provided just to make sure LearnOSM is not being improperly used, for instance as a pizza sales advert! Perhaps put a few phrases through a translation site just to ensure the results are as expected.
+>If in any doubt, run a few 'dip tests' on the text provided just to make sure LearnOSM is not being improperly used, for instance as a pizza sales advert! Perhaps put a few phrases through a translation site just to ensure the results are as expected.  
+>The Transifex process seems to alter the formatting slightly -  
+
+      ![download complete][]
+      
+      -      The OSM data wil  
+
+becomes  
+
+      ![download complete][]
+      
+      -⇥ Die OSM-Da
+
+which can be simply fixed using a search & replace in a text editor.
 
 
 ##Adding New Languages
