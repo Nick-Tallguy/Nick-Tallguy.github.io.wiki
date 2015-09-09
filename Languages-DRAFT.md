@@ -1,11 +1,47 @@
 #Languages & Translations - DRAFT  
 
-##Transifex - managing the translation process
+##Transifex - managing the translation process (Uploading a file/module for translation)
+
+Although it is possible to use a different source language for each module for translation, in this example English is used, and the Tranisfex site for LearnOSM is set to use English as the default.  
 
 The files within LearnOSM have a suffix of .md  and are in the **markdown** format. The Transifex site does not entirely understand this format, but it will accept the files with their original filename, if they are described as a .txt file when uploading them. 
 
 To submit a file/module for translaton, navigate to <https://www.transifex.com/hotosm/learnosm-1/content/> and click on the green button **+ Add New Resource** which will launch a window 
 
+![selection_001](https://cloud.githubusercontent.com/assets/6763965/9771238/b0415c2e-572c-11e5-80fa-c2ac04fba396.jpg)
+
+**File** - In the top box, browse to the file to be uploaded - for example;  
+/home/nick/HOT/Test_Learnosm/Nick-Tallguy.github.io/_posts/en/coordination/0500-10-25-tasking-manager.md  
+**NAME** - use the filename, eg: 0500-10-25-tasking-manager.md  
+**FILE FORMAT** - use .txt
+
+& upload the file. 
+
+The file / module will be processed by the Transifex site and broken up into strings suitable for translation. Add a tag to the file to indicate which section the module belongs in, eg; **coordination**
+
+
+##Transifex - downloading a completed translation  
+
+You may have to explore the Transifex site to establish when a module has been translated - further investigation needed to see if it will send a notification.
+
+Within the language concerned, click on the filename for a file which is completely translated, and click on **Download for use**, and your file will be downloaded;  
+**for_use_learnosm-1_0600-12-13-osm-in-qgismd_de.txt**  
+
+rename the file: **0600-12-13-osm-in-qgis.md** and place it in the appropriate folder, in this case
+    /home/nick/HOT/Test_Learnosm/Nick-Tallguy.github.io/_posts/de/coordination  
+
+Before uploading, make sure the header information does not need amending. In this instance the translator has already carried out the necessary changes, and the header information is;
+
+    ---
+    layout: doc
+    title: OSM-Daten in QGIS nutzen
+    permalink: /de/osm-data/osm-in-qgis/
+    lang: de
+    category: osm-data
+    ---
+    
+    OSM-Daten in QGIS nutzen
+    =================
 
 
 ##Adding New Languages
