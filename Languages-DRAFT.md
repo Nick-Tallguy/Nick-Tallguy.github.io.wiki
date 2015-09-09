@@ -43,6 +43,11 @@ Before uploading, make sure the header information does not need amending. In th
     OSM-Daten in QGIS nutzen
     =================
 
+Now add this to LearnOSM, probably via this staging site, in your usual way. 
+
+>**Note**  
+>If in any doubt, run a few 'dip tests' on the text provided just to make sure LearnOSM is not being improperly used, for instance as a pizza sales advert! Perhaps put a few phrases through a translation site just to ensure the results are as expected.
+
 
 ##Adding New Languages
 This involves editing 3 files;
