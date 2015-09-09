@@ -6,7 +6,7 @@ Although it is possible to use a different source language for each module for t
 
 The files within LearnOSM have a suffix of .md  and are in the **markdown** format. The Transifex site does not entirely understand this format, but it will accept the files with their original filename, if they are described as a .txt file when uploading them. 
 
-To submit a file/module for translaton, navigate to <https://www.transifex.com/hotosm/learnosm-1/content/> and click on the green button **+ Add New Resource** which will launch a window 
+Revision of the modules is an ongoing process, so please only upload a module once it has been reviewed and amended as necessary. To submit a file/module for translaton, navigate to <https://www.transifex.com/hotosm/learnosm-1/content/> and click on the green button **+ Add New Resource** which will launch a window 
 
 ![selection_001](https://cloud.githubusercontent.com/assets/6763965/9771238/b0415c2e-572c-11e5-80fa-c2ac04fba396.jpg)
 
