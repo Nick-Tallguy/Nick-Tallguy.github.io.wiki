@@ -47,7 +47,8 @@ Now add this to LearnOSM, probably via this staging site, in your usual way.
 
 >**Note**  
 >If in any doubt, run a few 'dip tests' on the text provided just to make sure LearnOSM is not being improperly used, for instance as a pizza sales advert! Perhaps put a few phrases through a translation site just to ensure the results are as expected.  
->The Transifex process seems to alter the formatting slightly -  
+
+**The Transifex process seems to alter the formatting slightly** -  
 
       ![download complete][]
       
@@ -59,7 +60,7 @@ becomes
       
       -⇥ Die OSM-Da
 
-which can be simply fixed using a search & replace in a text editor.
+which can be simply fixed using a search & replace in a text editor.  Search on -x and replace it with 6 spaces.  
 
 
 ##Adding New Languages
