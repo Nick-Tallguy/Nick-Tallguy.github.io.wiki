@@ -4,6 +4,8 @@ You are viewing these instructions on a 'staging site', but the information is t
 
 LearnOSM has not used Transifex before, and we're also learning! Feedback is appreciated. At present we're not sure how many formatting marks will actually appear in the file that you view, or in the file which we download at the end of the process, so this guide is written on a very provisional basis.
 
+There are limitations on how many languages we can actually display on LearnOSM. Please check if there is a generic version of your language before requesting another language. Although Transifex can cope with the variations on Spanish & English, LearnOSM cannot - please can you see if the main language 'will do'. Get in touch if there is a real problem and we'll try to sort something out.
+
 ##Priorities  
 
 We are carrying out a review of any guide before uploading it to Transifex, and you will see the date of that review at the head of the file. Some of these guides may already have been translated, but we can only offer the guide for translation from the latest version, which will be the one with the review date. It may be that only the context has altered where some guides have moved to different sections of LearnOSM. As there is no way for us to indicate that a particular module does not need translating in a particular language, you may wish to compare the modules against what is already on [LearnOSM](http://nick-tallguy.github.io/en/), in case it has already been translated. In a perfect world we would like each module translated, and another person to verify the translation - this is possible with the Transifex system, but only if enough people provide translations!
